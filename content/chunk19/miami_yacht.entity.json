@@ -1754,11 +1754,7 @@
 				},
 				"m_vGlobalSize": {
 					"type": "SVector3",
-					"value": {
-						"x": 13.390199661254885,
-						"y": 10.99590015411377,
-						"z": 3.158250093460083
-					}
+					"value": { "x": 9.79, "y": 6.596, "z": 3.15825 }
 				},
 				"m_eBoundsType": {
 					"type": "ZBoxReflectionEntity.EBoundsType",
