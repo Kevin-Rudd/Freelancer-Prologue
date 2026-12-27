@@ -1,0 +1,903 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/thefacility/createcontract_module_002_b_miami.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/thefacility/createcontract_module_002_b_miami.brick].pc_entityblueprint",
+	"subType": "brick",
+	"rootEntity": "fffffffffffffffe",
+	"subEntities": {
+		"b82fbf7f0ae58bae": {
+			"parent": "e6661668e092b897",
+			"name": "CurveItem",
+			"factory": "[modules:/zfloatcurvesource.class].pc_entitytype",
+			"blueprint": "[modules:/zfloatcurvesource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 1583349
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 2097152
+					}
+				},
+				"m_curve": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, -0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				}
+			}
+		},
+		"f89698ceb5e791a3": {
+			"parent": {
+				"ref": "7b97c5ff010220e4",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"name": "Intro",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"f221e6410b1e4114": {
+			"parent": "67570fbd1ed54882",
+			"name": "Seq_FlyIn_Polarbear_040_EndShot",
+			"factory": "[modules:/zsequenceentity.class].pc_entitytype",
+			"blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
+			"properties": {
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 3680501
+					}
+				},
+				"m_bLetterbox": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eLetterBoxAspect": {
+					"type": "ZSequenceEntity.ELetterBoxAspect",
+					"value": "LETTERBOXASPECT_CINEMASCOPE"
+				},
+				"m_letterboxFadeOut": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 1572864
+					}
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["9c544ed3000477a2", "ec8f4c67eee00733", "04bd10587173bbf5"],
+					"postInit": true
+				}
+			}
+		},
+		"7daf2362400d495e": {
+			"parent": "f89698ceb5e791a3",
+			"name": "GameEventListener",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint"
+		},
+		"ec8f4c67eee00733": {
+			"parent": "f221e6410b1e4114",
+			"name": "EntityTrack_ Cam_040_EndShot",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_targetEntity": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "3bbdb6207e817a24",
+						"externalScene": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype",
+						"exposedEntity": "CameraEntity01"
+					},
+					"postInit": true
+				},
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["898f676609bd257d"],
+					"postInit": true
+				}
+			}
+		},
+		"898f676609bd257d": {
+			"parent": "ec8f4c67eee00733",
+			"name": "TrajectoryTrack",
+			"factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+			"blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "ec8f4c67eee00733"
+				},
+				"m_bRestoreValueAfterEnd": {
+					"type": "bool",
+					"value": false
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["c4ca61e7b04b2937"],
+					"postInit": true
+				}
+			}
+		},
+		"fffffffffffffffe": {
+			"parent": null,
+			"name": "createcontract_module_002_b_miami",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint"
+		},
+		"a27ad83021ea7492": {
+			"parent": "04bd10587173bbf5",
+			"name": "ActiveCameraItem",
+			"factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
+			"blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 3680501
+					}
+				},
+				"m_pCamera": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "3bbdb6207e817a24",
+						"externalScene": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype",
+						"exposedEntity": "CameraEntity01"
+					}
+				}
+			}
+		},
+		"b7744185f2b7f580": {
+			"parent": "67570fbd1ed54882",
+			"name": "HeroSpawnSequenceDirector",
+			"factory": "[assembly:/_pro/design/screenplay/sequence.template?/herospawnsequencedirector.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/screenplay/sequence.template?/herospawnsequencedirector.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aSequences": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["f221e6410b1e4114"]
+				},
+				"FadeInHUD": {
+					"type": "bool",
+					"value": false
+				},
+				"m_rSpawner": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "17a834da877e5ba8",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+					}
+				}
+			},
+			"outputForwardings": {
+				"OnPlay": {
+					"OnStart": ["67570fbd1ed54882"]
+				},
+				"OnStop": {
+					"Stopped": ["67570fbd1ed54882"]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"67570fbd1ed54882": {
+			"parent": "f89698ceb5e791a3",
+			"name": "EstablishingShot",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
+			"events": {
+				"Stopped": {
+					"FadeIn": ["478e890cfff4084d"],
+					"SetTrue": ["156165525491adac"]
+				}
+			},
+			"inputForwardings": {
+				"Stop": {
+					"Stop": ["b7744185f2b7f580"]
+				}
+			}
+		},
+		"e6661668e092b897": {
+			"parent": "9c544ed3000477a2",
+			"name": "BlackWeight Track",
+			"factory": "[modules:/zentitypropertytrack.class].pc_entitytype",
+			"blueprint": "[modules:/zentitypropertytrack.class].pc_entityblueprint",
+			"properties": {
+				"m_sPropertyName": {
+					"type": "ZString",
+					"value": "BlackWeight"
+				},
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["b82fbf7f0ae58bae"]
+				},
+				"m_entityGroup": {
+					"type": "SEntityTemplateReference",
+					"value": "9c544ed3000477a2",
+					"postInit": true
+				}
+			}
+		},
+		"478e890cfff4084d": {
+			"parent": "f89698ceb5e791a3",
+			"name": "HUDControl",
+			"factory": "[assembly:/_pro/design/gamecore/hud/hud.template?/hudcontrol.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/hud/hud.template?/hudcontrol.entitytemplate].pc_entityblueprint"
+		},
+		"c4ca61e7b04b2937": {
+			"parent": "898f676609bd257d",
+			"name": "CurveTrajectoryItem",
+			"factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+			"blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+			"properties": {
+				"m_startTime": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 0
+					}
+				},
+				"m_duration": {
+					"type": "ZGameTime",
+					"value": {
+						"m_nTicks": 3680501
+					}
+				},
+				"m_CurveX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, -41.29999923706055, 0, 0, 0, -0, 0, -41.29999923706055],
+							[1, -41.29999923706055, 0, 0, 0, 0, 0, -41.29999923706055]
+						]
+					}
+				},
+				"m_CurveRotX": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0, -90.9000015258789, -2.700000047683716, 6.75, -7.199999809265137, 4.050000190734863, 0,
+								-90.9000015258789
+							],
+							[1, -90, 0, 0, 0, 0, 0, -90]
+						]
+					}
+				},
+				"m_CurveY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, -31.709999084472656, 0, 0, 0, -0, 0, -31.709999084472656],
+							[1, -31.709999084472656, 0, 0, 0, 0, 0, -31.709999084472656]
+						]
+					}
+				},
+				"m_CurveRotY": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[0, 0, 0, 0, 0, -0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
+						]
+					}
+				},
+				"m_CurveZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0, 2.740000009536743, 2.069999933242798, -5.175000190734863, 5.519999980926514,
+								-3.1050000190734863, 0, 2.740000009536743
+							],
+							[1, 2.049999952316284, 0, 0, 0, 0, 0, 2.049999952316284]
+						]
+					}
+				},
+				"m_CurveRotZ": {
+					"type": "ZCurve",
+					"value": {
+						"data": [
+							[
+								0, 49.470001220703125, 49.20000076293945, -123, 131.1999969482422, -73.80000305175781, 0,
+								49.470001220703125
+							],
+							[1, 33.06999969482422, 0, 0, 0, 0, 0, 33.06999969482422]
+						]
+					}
+				}
+			}
+		},
+		"9c544ed3000477a2": {
+			"parent": "f221e6410b1e4114",
+			"name": "EntityTrack_ FX_PF_PostfilterController",
+			"factory": "[modules:/zentitygroup.class].pc_entitytype",
+			"blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+			"properties": {
+				"m_aTracksAndGroups": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["e6661668e092b897"]
+				}
+			}
+		},
+		"156165525491adac": {
+			"parent": "f89698ceb5e791a3",
+			"name": "ValueBool_Basic",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint"
+		},
+		"04bd10587173bbf5": {
+			"parent": "f221e6410b1e4114",
+			"name": "Active Camera Track",
+			"factory": "[modules:/zrenderdestinationtrack.class].pc_entitytype",
+			"blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
+			"properties": {
+				"m_aItems": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["a27ad83021ea7492"]
+				}
+			}
+		},
+		"458d84a07ed0782d": {
+			"parent": "f221e6410b1e4114",
+			"name": "Cam_040_EndShot",
+			"factory": "[modules:/zcameraentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcameraentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -41.63332,
+							"y": -33.2716,
+							"z": 2.051554
+						},
+						"rotation": {
+							"x": -88.588776,
+							"y": -0.00022903213,
+							"z": 37.19729
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafe0ef60a9b7dcb": {
+			"parent": "fffffffffffffffe",
+			"name": "Contracts Changes",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe866d160b9449": {
+			"parent": "cafe0ef60a9b7dcb",
+			"name": "Folding_Table_A_01",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/folding_furniture_a.template?/folding_table_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/folding_furniture_a.template?/folding_table_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -39.72977,
+							"y": -22.536728,
+							"z": 0.5295771
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -89.74521
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			}
+		},
+		"cafefa5be17d6707": {
+			"parent": "cafe0ef60a9b7dcb",
+			"name": "Folding_Table_A_00",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/folding_furniture_a.template?/folding_table_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/folding_furniture_a.template?/folding_table_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -41.73345,
+							"y": -22.536728,
+							"z": 0.51996434
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -89.74521
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				}
+			}
+		},
+		"cafe27fb810c6a37": {
+			"parent": "cafe0ef60a9b7dcb",
+			"name": "Barrel_Metal_D_00_54",
+			"factory": "[assembly:/_pro/environment/templates/props/industrial/barrels_metal_a.template?/barrel_metal_d_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/industrial/barrels_metal_a.template?/barrel_metal_d_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -34.99283,
+							"y": -49.07341,
+							"z": -42.325996
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -177.9856
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafe4794e94ebade",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"cafe85dc643c9073": {
+			"parent": "cafe0ef60a9b7dcb",
+			"name": "Barrel_Metal_D_00_55",
+			"factory": "[assembly:/_pro/environment/templates/props/industrial/barrels_metal_a.template?/barrel_metal_d_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/industrial/barrels_metal_a.template?/barrel_metal_d_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -34.781036,
+							"y": -48.41516,
+							"z": -42.325897
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -29.992455
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafe4794e94ebade",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"cafea5735b972467": {
+			"parent": "cafe0ef60a9b7dcb",
+			"name": "Barrel_Metal_D_00_56",
+			"factory": "[assembly:/_pro/environment/templates/props/industrial/barrels_metal_a.template?/barrel_metal_d_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/industrial/barrels_metal_a.template?/barrel_metal_d_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -34.317,
+							"y": -48.962967,
+							"z": -42.32596
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -17.679337
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafe4794e94ebade",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+					}
+				}
+			}
+		}
+	},
+	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "997f61e432c2ecd2",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -7.480209,
+							"y": -30.33632,
+							"z": 3.132506
+						},
+						"rotation": {
+							"x": -0,
+							"y": 0,
+							"z": -176.68044
+						}
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "29a365f6e3ffc6e4",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_aDisguisesAllowed": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "5c37a497b404d333",
+							"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+						},
+						{
+							"ref": "6bbd9dabca083ab9",
+							"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+						},
+						{
+							"ref": "3046c92d11e1047d",
+							"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+						},
+						{
+							"ref": "a32fd264450ac7b1",
+							"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+						},
+						{
+							"ref": "40d88074ef62e729",
+							"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+						}
+					]
+				},
+				"m_bFrisk": {
+					"type": "bool",
+					"value": false
+				},
+				"m_rRequiredItemKeywords": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "3a3b32ca9e809f0f",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_AllowedProfessions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "5c37a497b404d333",
+							"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+						},
+						{
+							"ref": "6bbd9dabca083ab9",
+							"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+						},
+						{
+							"ref": "3046c92d11e1047d",
+							"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+						},
+						{
+							"ref": "a32fd264450ac7b1",
+							"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+						},
+						{
+							"ref": "40d88074ef62e729",
+							"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+						}
+					]
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "0f2bab98605b90c0",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "1cba2cdfcc40c631",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "08f2d9bad4cf87f2",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "5cadc6c861b92ac8",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "82d8e1793c44f2ef",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "f05681c0bcd644cb",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "9fa177a0774dfbd9",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "9c5c30acac9da625",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "ccf420e7e372b74e",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "666a93f8c1ed9f7f",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "921f727f58625b5d",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "90030375a934b018",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "4d2d4b2946aba161",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "53135fe51076b85d",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "3daf1d06e591b98d",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "f4ccd5d82d9ca092",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_bSpawnOnStart": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "cafe8787ed78e53d",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_bSpawnOnStart": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "c54252720d23f83b",
+					"externalScene": "[assembly:/_pro/scenes/bricks/gameessentialsbase.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_ridTemplate": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/_pro/online/default/cloudstorage/resources/menusystem/pages/missionend/missionend_page.json].pc_json",
+						"type": "weak"
+					}
+				}
+			}
+		}
+	],
+	"overrideDeletes": [
+		{
+			"ref": "a3f0ac3e7282f0ed",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "c44a3d399ed51b1f",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "b9e159bb9dedca86",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "cc9027d06a16eed5",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "11cdd2fed852624a",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "9e9be0a92d227f67",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "ba6129a8f944787f",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "758e18fd3761fe3d",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "bfc189f609398b7e",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "92d889ab422427c0",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "07470f9eb47cf068",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafed4a0e080ff80",
+			"externalScene": "[assembly:/_pro/scenes/missions/miami/miami_yacht.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafe610504e5ae8e",
+			"externalScene": "[assembly:/_pro/scenes/missions/miami/miami_yacht.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafe3e36a04742bb",
+			"externalScene": "[assembly:/_pro/scenes/missions/miami/miami_yacht.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafeb48bbfa3e300",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/_scene_mission_yacht.entity].pc_entitytemplate"
+		},
+		{
+			"ref": "cafe267cb681eea3",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafebd997ea7851a",
+			"externalScene": "[assembly:/_pro/scenes/missions/miami/miami_yacht.brick].pc_entitytype"
+		},
+		{
+			"ref": "cafe75654c103375",
+			"externalScene": "[assembly:/_pro/scenes/missions/miami/miami_yacht.brick].pc_entitytype"
+		}
+	],
+	"pinConnectionOverrides": [
+		{
+			"fromEntity": {
+				"ref": "fba7cfbaccc1a581",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"fromPin": "Stopped",
+			"toEntity": {
+				"ref": "47fc5c8146ff84d4",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"toPin": "Trigger"
+		},
+		{
+			"fromEntity": {
+				"ref": "c3bb04ce9fb67c00",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"fromPin": "Stopped",
+			"toEntity": {
+				"ref": "fdbc277df0e432e4",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"toPin": "Trigger"
+		},
+		{
+			"fromEntity": {
+				"ref": "fafcf2e01ae85229",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"fromPin": "Stopped",
+			"toEntity": {
+				"ref": "7c1ed10afae833e1",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"toPin": "Trigger"
+		}
+	],
+	"pinConnectionOverrideDeletes": [
+		{
+			"fromEntity": {
+				"ref": "fba7cfbaccc1a581",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"fromPin": "Stopped",
+			"toEntity": {
+				"ref": "0bae1373b67520ee",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"toPin": "In"
+		},
+		{
+			"fromEntity": {
+				"ref": "c3bb04ce9fb67c00",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"fromPin": "Stopped",
+			"toEntity": {
+				"ref": "0bae1373b67520ee",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"toPin": "In"
+		},
+		{
+			"fromEntity": {
+				"ref": "fafcf2e01ae85229",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"fromPin": "Stopped",
+			"toEntity": {
+				"ref": "0bae1373b67520ee",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype"
+			},
+			"toPin": "In"
+		}
+	],
+	"externalScenes": [
+		"[assembly:/_pro/scenes/bricks/gameessentialsbase.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/thefacility/levelcontrol_module_002_b_miami.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/miami/miami_yacht.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/thefacility/_scene_mission_yacht.entity].pc_entitytemplate",
+		"[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype"
+	],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

@@ -1,0 +1,12 @@
+{
+	"id": "00CC29E40B55CA7F",
+	"type": "PRIM",
+	"references": [
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/materials/levels/gecko/painted_metal_trims_gecko_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{ "id": "[assembly:/_pro/environment/materials/decals/dirt/decal_dirt_facade_b.mi].pc_mi", "type": "normal" }
+	]
+}

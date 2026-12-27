@@ -1,0 +1,10 @@
+{
+	"id": "00B694ED23BE4469",
+	"type": "PRIM",
+	"references": [
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/wood/planks_wooden_parquet_b_sbs.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}

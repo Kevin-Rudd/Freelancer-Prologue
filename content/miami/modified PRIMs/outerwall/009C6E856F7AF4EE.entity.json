@@ -1,0 +1,38 @@
+{
+	"factory": "009C6E856F7AF4EE",
+	"blueprint": "00B5DB4888B194DE",
+	"subType": "template",
+	"rootEntity": "a42fdda0ca064669",
+	"subEntities": {
+		"a42fdda0ca064669": {
+			"parent": null,
+			"name": "plywood_support_outerwall_B_00",
+			"factory": "0098124B3060620A",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": -9.502206, "y": -38.9426, "z": 2.587431 },
+						"rotation": { "x": -0, "y": 0, "z": -0 }
+					}
+				}
+			}
+		}
+	},
+	"propertyOverrides": [],
+	"overrideDeletes": [],
+	"pinConnectionOverrides": [],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [
+		{ "id": "00620E27B3DD0169", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/geometry/architecture/walls/plywood_walls_support_a.wl2?/plywood_support_outerwall_b.prim].pc_coll",
+			"type": "normal"
+		}
+	],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

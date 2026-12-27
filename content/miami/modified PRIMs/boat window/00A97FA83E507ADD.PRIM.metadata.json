@@ -1,0 +1,7 @@
+{
+	"id": "00A97FA83E507ADD",
+	"type": "PRIM",
+	"references": [
+		{ "id": "[assembly:/_pro/environment/materials/generic/metal/metal_painted_colormask_a.mi].pc_mi", "type": "normal" }
+	]
+}

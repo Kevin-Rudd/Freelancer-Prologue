@@ -1,0 +1,16 @@
+{
+	"id": "00C82B6705C2D998",
+	"type": "PRIM",
+	"references": [
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/metal/metal_painted_colormask_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/metal/metal_painted_colormask_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{ "id": "[assembly:/_pro/environment/materials/decals/mechanical/diamond_pattern_a.mi].pc_mi", "type": "normal" }
+	]
+}

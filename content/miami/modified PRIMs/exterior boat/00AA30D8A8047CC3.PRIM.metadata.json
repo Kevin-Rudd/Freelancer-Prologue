@@ -1,0 +1,35 @@
+{
+	"id": "00AA30D8A8047CC3",
+	"type": "PRIM",
+	"references": [
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/wood/planks_wooden_parquet_b_sbs.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/wood/planks_wooden_parquet_b_sbs.mi].pc_mi",
+			"type": "normal"
+		},
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/metal/metal_painted_colormask_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/wood/planks_wooden_parquet_b_sbs.mi].pc_mi",
+			"type": "normal"
+		},
+		{ "id": "[assembly:/_pro/environment/materials/decals/mechanical/diamond_pattern_a.mi].pc_mi", "type": "normal" }
+	]
+}

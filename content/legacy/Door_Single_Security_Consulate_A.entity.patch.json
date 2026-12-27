@@ -1,0 +1,40 @@
+{
+	"factory": "[assembly:/_pro/environment/templates/architecture/doors/doors_marrakech_a.template?/door_single_security_consulate_a.entitytemplate](sounddoorinteraction+[assembly:/templates/sound/customsoundtemplates.template?/sound_doorinteraction.entitytemplate].entitytype).pc_entitytype",
+	"blueprint": "[assembly:/_pro/environment/templates/architecture/doors/doors_marrakech_a.template?/door_single_security_consulate_a.entitytemplate](sounddoorinteraction+[assembly:/templates/sound/customsoundtemplates.template?/sound_doorinteraction.entitytemplate].entitytype).pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"abaf83a164073063",
+				{
+					"AddPropertyAlias": [
+						"m_bValueOpenFromInside",
+						{ "originalProperty": "m_bValueOpenFromInside", "originalEntity": "60e3c7ccb63bf3dd" }
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"abaf83a164073063",
+				{
+					"AddPropertyAlias": [
+						"m_bValueOpenFromOutside",
+						{ "originalProperty": "m_bValueOpenFromOutside", "originalEntity": "60e3c7ccb63bf3dd" }
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"abaf83a164073063",
+				{
+					"AddPropertyAlias": [
+						"m_bValueUnlockIfOpened",
+						{ "originalProperty": "m_bValueUnlockIfOpened", "originalEntity": "60e3c7ccb63bf3dd" }
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

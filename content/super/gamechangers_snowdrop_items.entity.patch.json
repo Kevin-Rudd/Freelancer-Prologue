@@ -1,0 +1,27 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/thefacility/gamechangers_snowdrop_items.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/thefacility/gamechangers_snowdrop_items.brick].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"04a7d3844f623343",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": { "x": 1.075557, "y": -10.339601, "z": 4.149715 },
+									"rotation": { "x": -0, "y": 0, "z": -111.202545 }
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

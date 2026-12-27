@@ -1,0 +1,25 @@
+{
+	"id": "00F0F9942BE0BB3F",
+	"type": "PRIM",
+	"references": [
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/wood/wood_plank_a.mi].pc_mi", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/metal/metal_painted_colormask_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{ "id": "[assembly:/_pro/environment/materials/decals/wall/decal_details_plywood_a.mi].pc_mi", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/materials/decals/wall/decal_details_plywood_a_nodif.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/architecture/walls/plywood_white_wall_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{ "id": "[assembly:/_pro/environment/materials/generic/floor/vinyl_nobbles_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/metal/metal_painted_worn.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/wall/concrete_bare_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/decals/mechanical/diamond_pattern_a.mi].pc_mi", "type": "normal" }
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"id": "00AB1E2E339A12AF",
+	"type": "PRIM",
+	"references": [
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" }
+	]
+}

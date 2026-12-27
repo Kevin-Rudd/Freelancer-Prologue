@@ -1,0 +1,26 @@
+{
+	"id": "001AB6B790B173B3",
+	"type": "PRIM",
+	"references": [
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/floor/carpet_felt_charcoal_b.mi].pc_mi", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/metal/metal_painted_colormask_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/wood/wood_plywood_b.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/wall/plaster_stucco_paint_white_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/decals/wall/decal_details_plywood_a_nodif.mi].pc_mi",
+			"type": "normal"
+		},
+		{ "id": "[assembly:/_pro/environment/materials/generic/metal/metal_painted_worn.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/wall/concrete_bare_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/architecture/floors/floor_mobile_home_a.mi].pc_mi", "type": "normal" }
+	]
+}

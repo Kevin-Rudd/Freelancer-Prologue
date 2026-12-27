@@ -1,0 +1,16 @@
+{
+	"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/contracts/missions.sweetmenutext].pc_localized-textlist",
+	"lines": {
+		"UI_CONTRACT_POLARBEAR_MODULE_002_B_TITLE": {
+			"chineseSimplified": "麻雀",
+			"chineseTraditional": "麻雀",
+			"english": "The Sparrow",
+			"french": "Le Moineau",
+			"german": "Der Spatz",
+			"italian": "Il Passero",
+			"japanese": "スズメ",
+			"russian": "Воробей",
+			"spanish": "El Gorrión"
+		}
+	}
+}

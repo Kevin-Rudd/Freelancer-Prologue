@@ -1,0 +1,694 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/thefacility/vr_overrides_polarbear002_miami.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/thefacility/vr_overrides_polarbear002_miami.brick].pc_entityblueprint",
+	"subType": "brick",
+	"rootEntity": "fffffffffffffffe",
+	"subEntities": {
+		"abe383bea7a1b9f9": {
+			"parent": "cafedf9f1d631eda",
+			"name": "Ropes_Laying_A05",
+			"factory": "[assembly:/_pro/environment/templates/props/equipment/storage_equipment_a.template?/ropes_laying_b_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/equipment/storage_equipment_a.template?/ropes_laying_b_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 5.342712, "y": 7.033955, "z": -2.876308 },
+						"rotation": { "x": 3.000456, "y": 0.99862933, "z": 64.68015 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "1b8d8baeeb9c26f2",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"ed5cfb3b32ac35d1": {
+			"parent": "cafedf9f1d631eda",
+			"name": "VolumeBox 4",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": -12.08673, "y": -7.400002, "z": -1.110372 },
+						"rotation": { "x": -0, "y": 0, "z": 89.64912 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 91.64440155029295, "y": 3.173939943313598, "z": 0.5250629782676697 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe", "postInit": true }
+			}
+		},
+		"f0018e6e310e2eac": {
+			"parent": "cafedf9f1d631eda",
+			"name": "VolumeBox 3",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": -26.83138, "y": 18.25084, "z": 3.281994 },
+						"rotation": { "x": -0, "y": 0, "z": 89.64912 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 41.00410079956055, "y": 32.3484992980957, "z": 0.5250629782676697 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe", "postInit": true }
+			}
+		},
+		"75edc4faab591bd7": {
+			"parent": "cafedf9f1d631eda",
+			"name": "VolumeBox",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 23.70729, "y": 0.418983, "z": 2.361994 },
+						"rotation": { "x": -0, "y": 0, "z": 89.64912 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 91.28800201416016, "y": 23.870100021362305, "z": 0.5250629782676697 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe", "postInit": true }
+			}
+		},
+		"95c730bb3b73e490": {
+			"parent": "cafedf9f1d631eda",
+			"name": "Barge_Landing_Board_A_00_03",
+			"factory": "[assembly:/_pro/vehicles/templates/barge_a.template?/barge_landing_board_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/vehicles/templates/barge_a.template?/barge_landing_board_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 5.342868, "y": 8.790522, "z": 0.132717 },
+						"rotation": { "x": -0, "y": 0, "z": 90 }
+					}
+				},
+				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 0.699999988079071, "y": 1, "z": 1 } },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "1b8d8baeeb9c26f2",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"32efd4d47a3fdc24": {
+			"parent": "cafedf9f1d631eda",
+			"name": "Military_Box_Wooden_A_00_104",
+			"factory": "[assembly:/_pro/environment/templates/props/containers/military_containers_a.template?/military_box_wooden_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/containers/military_containers_a.template?/military_box_wooden_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 6.069702, "y": 12.42929, "z": 0.323243 },
+						"rotation": { "x": -0, "y": 0, "z": 90.67187 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "1b8d8baeeb9c26f2",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"fffffffffffffffe": {
+			"parent": null,
+			"name": "Scene",
+			"factory": "[modules:/zspatialentity.class].pc_entitytype",
+			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint"
+		},
+		"276a8fd9da0a1454": {
+			"parent": "cafedf9f1d631eda",
+			"name": "ItsATrap",
+			"factory": "[modules:/zitsatrap.class].pc_entitytype",
+			"blueprint": "[modules:/zitsatrap.class].pc_entityblueprint",
+			"properties": {
+				"m_bEnabled": { "type": "bool", "value": false },
+				"m_bUseTimer": { "type": "bool", "value": false },
+				"m_eDeathType": { "type": "EDeathType", "value": "eDT_BLOODY_KILL" },
+				"m_eDeathContext": { "type": "EDeathContext", "value": "eDC_ACCIDENT" },
+				"m_aKillBoxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"75edc4faab591bd7",
+						"3fe7dfe965b91816",
+						"f0018e6e310e2eac",
+						"ed5cfb3b32ac35d1",
+						"814acaeaca872e38",
+						"ac4b99a4d5926943",
+						"af0dce1b89c2c53d"
+					],
+					"postInit": true
+				}
+			}
+		},
+		"5000a2b08d1dde81": {
+			"parent": "cafedf9f1d631eda",
+			"name": "Military_Box_Wooden_A_00_105",
+			"factory": "[assembly:/_pro/environment/templates/props/containers/military_containers_a.template?/military_box_wooden_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/containers/military_containers_a.template?/military_box_wooden_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 6.059335, "y": 11.54603, "z": 0.323242 },
+						"rotation": { "x": -0, "y": 0, "z": 90.67187 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "1b8d8baeeb9c26f2",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"28e94cf4c697972a": {
+			"parent": "cafedf9f1d631eda",
+			"name": "Barge_Landing_Board_A_00_04",
+			"factory": "[assembly:/_pro/vehicles/templates/barge_a.template?/barge_landing_board_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/vehicles/templates/barge_a.template?/barge_landing_board_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 5.342871, "y": 11.66279, "z": 0.132717 },
+						"rotation": { "x": -0, "y": 0, "z": 90 }
+					}
+				},
+				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 0.699999988079071, "y": 1, "z": 1 } },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "1b8d8baeeb9c26f2",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"814acaeaca872e38": {
+			"parent": "cafedf9f1d631eda",
+			"name": "VolumeBox 5",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": -1.120697, "y": -44.41737, "z": -1.306762 },
+						"rotation": { "x": -0, "y": 0, "z": -180 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 25.82270050048828, "y": 3.173939943313598, "z": 0.1322840005159378 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
+			}
+		},
+		"3fe7dfe965b91816": {
+			"parent": "cafedf9f1d631eda",
+			"name": "VolumeBox 2",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": -37.92669, "y": -26.0109, "z": 3.281994 },
+						"rotation": { "x": -0, "y": 0, "z": 89.64912 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 39.18410110473633, "y": 55.08089828491211, "z": 0.5250629782676697 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
+			}
+		},
+		"ac4b99a4d5926943": {
+			"parent": "cafedf9f1d631eda",
+			"name": "VolumeBox 7",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 20.72508, "y": -24.39808, "z": -1.306762 },
+						"rotation": { "x": -0, "y": 0, "z": 90 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 25.82270050048828, "y": 15.010199546813965, "z": 0.1322840005159378 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
+			}
+		},
+		"c39d99254b213c7e": {
+			"parent": "cafedf9f1d631eda",
+			"name": "VolumeTriggerCharacter",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_TriggerOnHitman": { "type": "bool", "value": false },
+				"m_TriggerOnActorPacified": { "type": "bool", "value": true },
+				"m_TriggerOnActorAlive": { "type": "bool", "value": true },
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"75edc4faab591bd7",
+						"3fe7dfe965b91816",
+						"f0018e6e310e2eac",
+						"ed5cfb3b32ac35d1",
+						"814acaeaca872e38",
+						"ac4b99a4d5926943",
+						"af0dce1b89c2c53d"
+					],
+					"postInit": true
+				}
+			},
+			"events": { "OnFalse": { "Disable": ["276a8fd9da0a1454"] }, "OnTrue": { "Enable": ["276a8fd9da0a1454"] } }
+		},
+		"11237a679890c268": {
+			"parent": "cafedf9f1d631eda",
+			"name": "Act_MR_Stand_Phone_Text",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": -39.76057, "y": 12.61038, "z": 0.539159 },
+						"rotation": { "x": -0, "y": 0, "z": 177.91042 }
+					}
+				},
+				"m_ePerceptionSensitivity": { "type": "EActorPerceptionSensitivity", "value": "APS_AMBIENT_PREOCCUPIED" },
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "8b0b3177f39c0377",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+					}
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe", "postInit": true }
+			},
+			"subsets": { "Replicable": ["fffffffffffffffe"] }
+		},
+		"af0dce1b89c2c53d": {
+			"parent": "cafedf9f1d631eda",
+			"name": "VolumeBox 6",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": -1.120697, "y": -38.68653, "z": -1.306762 },
+						"rotation": { "x": -0, "y": 0, "z": -180 }
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": { "x": 25.82270050048828, "y": 3.173939943313598, "z": 0.1322840005159378 }
+				},
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
+			}
+		},
+		"5969f56da3f3d6ed": {
+			"parent": "cafedf9f1d631eda",
+			"name": "CoverPlane311",
+			"factory": "[modules:/zcoverplane.class].pc_entitytype",
+			"blueprint": "[modules:/zcoverplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 12.09577, "y": -9.254026, "z": 3.20164 },
+						"rotation": { "x": -0.007448605, "y": 0.35271508, "z": 89.39184 }
+					}
+				},
+				"m_fCoverLength": { "type": "float32", "value": 1.4192500114440918 },
+				"m_eCoverSize": { "type": "ZCoverPlane.ECoverSize", "value": "eLowCover" },
+				"m_fCoverDepth": { "type": "float32", "value": 0 },
+				"m_bWindowCover": { "type": "bool", "value": false },
+				"m_bCornerRightEnabled": { "type": "bool", "value": false },
+				"m_bCornerLeftEnabled": { "type": "bool", "value": false },
+				"m_eCoverType": { "type": "ZCoverPlane.ECoverType", "value": "eCoverAndRail" },
+				"m_bNPCUseCover": { "type": "bool", "value": true },
+				"m_bHeroPushNPCOverRail": { "type": "bool", "value": false },
+				"m_bHeroDumpedBodyHidden": { "type": "bool", "value": false },
+				"m_bHeroPacifyPushedNPC": { "type": "bool", "value": true },
+				"m_bIllegal": { "type": "bool", "value": false },
+				"m_eidParent": { "type": "SEntityTemplateReference", "value": "fffffffffffffffe" }
+			}
+		},
+		"7b4f163ce61e8a28": {
+			"parent": "cafedf9f1d631eda",
+			"name": "Mattress_A_Folded_C_00_34",
+			"factory": "[assembly:/_pro/environment/templates/props/bedroom/bedding_a.template?/mattress_a_folded_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/bedroom/bedding_a.template?/mattress_a_folded_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 6.091666, "y": 12.02659, "z": 0.800575 },
+						"rotation": { "x": 89.66304, "y": 0.000057295714, "z": -89.99994 }
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "1b8d8baeeb9c26f2",
+						"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+					}
+				}
+			}
+		},
+		"cafedf9f1d631eda": {
+			"parent": "fffffffffffffffe",
+			"name": "VR Crap",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		}
+	},
+	"propertyOverrides": [
+		{
+			"entities": [
+				{
+					"ref": "2e6979ca2e576254",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "2db2a023251f70f4",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "f452e1fd108a9a8f",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "9678e1b97d5083b8",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "31f28dcbfdc013b2",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": { "m_bBodyDumpEnabled": { "type": "bool", "value": false } }
+		},
+		{
+			"entities": [
+				{
+					"ref": "7536802082e796dc",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": -0.426561, "y": -32.24398, "z": -3.165151 },
+						"rotation": { "x": 3.8335428, "y": 0.015355289, "z": 34.26693 }
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "85f810d334756baf",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": { "m_fCoverDepth": { "type": "float32", "value": 0 } }
+		},
+		{
+			"entities": [
+				{
+					"ref": "b6e1e40affb09d5a",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 1.157694, "y": -32.09275, "z": -0.261505 },
+						"rotation": { "x": -0, "y": 0, "z": 133.02733 }
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "498a606e91b9eedc",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 4.419905, "y": 10.24849, "z": 0.298737 },
+						"rotation": { "x": -0, "y": 0, "z": -0 }
+					}
+				},
+				"m_PrimitiveScale": { "type": "SVector3", "value": { "x": 1, "y": 0.7300000190734863, "z": 1 } }
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "c8baed5e802d57fb",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 0.998164, "y": -31.91411, "z": -0.213326 },
+						"rotation": { "x": -0, "y": 0, "z": 133.02733 }
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "11246c87891d752e",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				},
+				{
+					"ref": "9a67d1b6d584e87f",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": { "m_bCanHang": { "type": "bool", "value": false } }
+		},
+		{
+			"entities": [
+				{
+					"ref": "8f6ffcd48e16077a",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 1.095416, "y": -31.47004, "z": -0.190036 },
+						"rotation": { "x": 4.2847133, "y": -0.56689394, "z": 68.3517 }
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "5ca17248ace6f59a",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_bAllowJumpToLedgeLeft": { "type": "bool", "value": false },
+				"m_bAllowJumpToLedgeRight": { "type": "bool", "value": false },
+				"m_bAnchorEnabled": { "type": "bool", "value": true },
+				"m_bCanHang": { "type": "bool", "value": false },
+				"m_bCanStandOnLedge": { "type": "bool", "value": true },
+				"m_bMountableFromTop": { "type": "bool", "value": true },
+				"m_bMountDismountRight": { "type": "bool", "value": true },
+				"m_bWalkable": { "type": "bool", "value": false },
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 12.85964, "y": -13.96419, "z": 3.136326 },
+						"rotation": { "x": -0, "y": 0, "z": -179.88638 }
+					}
+				},
+				"m_vSize": { "type": "SVector2", "value": { "x": 1.359179973602295, "y": 0.4900000095367432 } }
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "6dc77c2d02fd9b9b",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": { "m_bHeroPacifyPushedNPC": { "type": "bool", "value": true } }
+		},
+		{
+			"entities": [
+				{
+					"ref": "99ad047751d60bb8",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 12.36409, "y": -9.626391, "z": 3.141577 },
+						"rotation": { "x": -0, "y": 0, "z": 89.98464 }
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "c3bcc3a5f5590315",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_bCanHang": { "type": "bool", "value": false },
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": 12.36458, "y": -12.33851, "z": 3.141577 },
+						"rotation": { "x": -0, "y": 0, "z": 90.0165 }
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "91d4e6dccceb1892",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": -0.549391, "y": -32.10667, "z": -3.180079 },
+						"rotation": { "x": -0, "y": 0, "z": -180 }
+					}
+				}
+			}
+		},
+		{
+			"entities": [
+				{
+					"ref": "e56cbd2b1d684249",
+					"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+				}
+			],
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": { "x": -14.60518, "y": -45.65812, "z": -61.08215 },
+						"rotation": { "x": -0, "y": 0, "z": -92.0768 }
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": { "x": 1.2400000095367432, "y": 1.409999966621399, "z": 1 }
+				}
+			}
+		}
+	],
+	"overrideDeletes": [
+		{
+			"ref": "7536802082e796dc",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "498a606e91b9eedc",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "11246c87891d752e",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "44ed9927e50f06a2",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "99ad047751d60bb8",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "3777098c781850ae",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "c3bcc3a5f5590315",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		},
+		{
+			"ref": "91d4e6dccceb1892",
+			"externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype"
+		}
+	],
+	"pinConnectionOverrides": [
+		{
+			"fromEntity": {
+				"ref": "c426cf4ed5c4b60e",
+				"externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+			},
+			"fromPin": "OnStart",
+			"toEntity": "11237a679890c268",
+			"toPin": "Start"
+		}
+	],
+	"pinConnectionOverrideDeletes": [],
+	"externalScenes": [
+		"[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht_miami.brick].pc_entitytype",
+		"[assembly:/_pro/scenes/missions/thefacility/npc_module_002_miami.brick].pc_entitytype"
+	],
+	"quickEntityVersion": 3.2,
+	"extraFactoryReferences": [],
+	"extraBlueprintReferences": [],
+	"comments": []
+}

@@ -1,0 +1,233 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/thefacility/gamechangers_big_brother_cameras.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/missions/thefacility/gamechangers_big_brother_cameras.brick].pc_entityblueprint",
+	"patch": [
+		{ "RemoveEntity": "313ba1352dcccac4" },
+		{ "PatchEntity": ["5babcecaef8b0f62", { "RemoveProperty": "m_eidParent" }] },
+		{
+			"PatchEntity": [
+				"5babcecaef8b0f62",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": { "x": -4.958275, "y": 20.37812, "z": 6.1246605 },
+									"rotation": { "x": -13.363445, "y": -0.97375596, "z": -178.49365 }
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"5babcecaef8b0f62",
+				{
+					"PatchPropertyValue": [
+						"m_eRoomBehaviour",
+						{ "Set": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" } },
+						false
+					]
+				}
+			]
+		},
+		{ "PatchEntity": ["5babcecaef8b0f62", { "SetPropertyPostInit": ["m_eRoomBehaviour", false] }] },
+		{ "PatchEntity": ["b96ba00e22eea140", { "RemoveProperty": "m_eidParent" }] },
+		{
+			"PatchEntity": [
+				"b96ba00e22eea140",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": { "x": -33.28137, "y": 11.391079, "z": 4.859916 },
+									"rotation": { "x": -0, "y": 0, "z": -89.1069 }
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b96ba00e22eea140",
+				{
+					"PatchPropertyValue": [
+						"m_eRoomBehaviour",
+						{ "Set": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" } },
+						false
+					]
+				}
+			]
+		},
+		{ "PatchEntity": ["b96ba00e22eea140", { "SetPropertyPostInit": ["m_eRoomBehaviour", false] }] },
+		{
+			"PatchEntity": [
+				"b96ba00e22eea140",
+				{ "PatchPropertyValue": ["DetectionDistance", { "Set": { "type": "float32", "value": 15 } }, false] }
+			]
+		},
+		{ "PatchEntity": ["b96ba00e22eea140", { "SetPropertyPostInit": ["DetectionDistance", false] }] },
+		{ "PatchEntity": ["e3ba7644d6778986", { "SetParent": "fffffffffffffffe" }] },
+		{ "PatchEntity": ["d046874a3f1c5c7f", { "RemoveProperty": "m_eidParent" }] },
+		{
+			"PatchEntity": [
+				"d046874a3f1c5c7f",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": { "x": 7.940199, "y": 3.586712, "z": 10.275894 },
+									"rotation": { "x": -31.107904, "y": 0.6485264, "z": -95.21641 }
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"d046874a3f1c5c7f",
+				{
+					"PatchPropertyValue": [
+						"m_eRoomBehaviour",
+						{ "Set": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" } },
+						false
+					]
+				}
+			]
+		},
+		{ "PatchEntity": ["d046874a3f1c5c7f", { "SetPropertyPostInit": ["m_eRoomBehaviour", false] }] },
+		{ "PatchEntity": ["fffffffffffffffe", { "SetName": "Gamechangers_big_brother_cameras" }] },
+		{ "PatchEntity": ["428fbbbb4a2412be", { "SetParent": "e3ba7644d6778986" }] },
+		{ "PatchEntity": ["428fbbbb4a2412be", { "RemoveProperty": "m_eidParent" }] },
+		{
+			"PatchEntity": [
+				"428fbbbb4a2412be",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": { "x": 12.263367, "y": -26.987373, "z": -0.45233783 },
+									"rotation": { "x": -0, "y": 0, "z": -180 }
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{ "PatchEntity": ["6c73818b4229a465", { "RemoveProperty": "m_eidParent" }] },
+		{
+			"PatchEntity": [
+				"6c73818b4229a465",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": { "x": -10.407067, "y": -3.9103026, "z": 6.090411 },
+									"rotation": { "x": -0, "y": 0, "z": 92.81951 }
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"6c73818b4229a465",
+				{
+					"PatchPropertyValue": [
+						"m_eRoomBehaviour",
+						{ "Set": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" } },
+						false
+					]
+				}
+			]
+		},
+		{ "PatchEntity": ["6c73818b4229a465", { "SetPropertyPostInit": ["m_eRoomBehaviour", false] }] },
+		{
+			"PatchEntity": [
+				"6c73818b4229a465",
+				{
+					"PatchPropertyValue": [
+						"RotationOffset",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": { "x": 0, "y": 0, "z": 0 },
+									"rotation": { "x": -9.199965, "y": 0, "z": 0 }
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{ "PatchEntity": ["6c73818b4229a465", { "SetPropertyPostInit": ["RotationOffset", false] }] },
+		{ "PatchEntity": ["b14a89482327ff7a", { "RemoveProperty": "m_eidParent" }] },
+		{
+			"PatchEntity": [
+				"b14a89482327ff7a",
+				{
+					"PatchPropertyValue": [
+						"m_mTransform",
+						{
+							"Set": {
+								"type": "SMatrix43",
+								"value": {
+									"position": { "x": -10.404999, "y": 13.413618, "z": 2.9484482 },
+									"rotation": { "x": -13.363859, "y": -0.97498494, "z": 92.130424 }
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"b14a89482327ff7a",
+				{
+					"PatchPropertyValue": [
+						"m_eRoomBehaviour",
+						{ "Set": { "type": "ZSpatialEntity.ERoomBehaviour", "value": "ROOM_DYNAMIC" } },
+						false
+					]
+				}
+			]
+		},
+		{ "PatchEntity": ["b14a89482327ff7a", { "SetPropertyPostInit": ["m_eRoomBehaviour", false] }] },
+		{ "RemoveExternalScene": "[assembly:/_pro/scenes/missions/thefacility/location_interior.brick].pc_entitytype" },
+		{ "RemoveExternalScene": "[assembly:/_pro/scenes/missions/thefacility/dressing_module_002.brick].pc_entitytype" },
+		{ "RemoveExternalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_yacht.brick].pc_entitytype" }
+	],
+	"patchVersion": 7
+}

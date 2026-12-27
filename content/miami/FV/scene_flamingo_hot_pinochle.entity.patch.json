@@ -1,0 +1,9 @@
+{
+	"factory": "[assembly:/_pro/scenes/missions/miami/scene_flamingo_hot_pinochle.entity].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/scenes/missions/miami/scene_flamingo_hot_pinochle.entity].pc_entityblueprint",
+	"patch": [
+		{ "RemoveExternalScene": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype" },
+		{ "RemoveExternalScene": "[assembly:/_pro/scenes/missions/miami/override_pinochle.brick].pc_entitytype" }
+	],
+	"patchVersion": 7
+}

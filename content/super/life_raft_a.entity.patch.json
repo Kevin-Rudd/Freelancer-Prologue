@@ -1,0 +1,47 @@
+{
+	"factory": "[assembly:/_pro/environment/geometry/props/facility_props/life_raft_a.wl2?/life_raft_a_00.linkedprim].pc_entitytype",
+	"blueprint": "[assembly:/templates/linkedtemplatedestruction.template?/destructionsystem01.entitytemplate].pc_entityblueprint",
+	"patch": [
+		{
+			"PatchEntity": [
+				"0b42cb970d25fdbc",
+				{
+					"PatchPropertyValue": [
+						"m_ResourceID",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/environment/geometry/props/harbour_props/liferaft_container_a.wl2?/liferaft_container_a.linkedprim].pc_linkedprim",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		},
+		{
+			"PatchEntity": [
+				"0b42cb970d25fdbc",
+				{
+					"PatchPropertyValue": [
+						"m_CollisionResourceID",
+						{
+							"Set": {
+								"type": "ZRuntimeResourceID",
+								"value": {
+									"id": "[assembly:/_pro/environment/geometry/props/harbour_props/liferaft_container_a.wl2?/liferaft_container_a.linkedprim].pc_coll",
+									"type": "normal"
+								}
+							}
+						},
+						false
+					]
+				}
+			]
+		}
+	],
+	"patchVersion": 7
+}

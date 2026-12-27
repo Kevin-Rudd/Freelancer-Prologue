@@ -1,0 +1,15 @@
+{
+	"id": "001AB4DA488E7BA6",
+	"type": "PRIM",
+	"references": [
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/metal/metal_painted_colormask_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{
+			"id": "[assembly:/_pro/environment/materials/generic/metal/metal_painted_colormask_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{ "id": "[assembly:/_pro/environment/materials/decals/mechanical/diamond_pattern_a.mi].pc_mi", "type": "normal" }
+	]
+}

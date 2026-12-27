@@ -1,0 +1,20 @@
+{
+	"id": "00D511156889A59F",
+	"type": "PRIM",
+	"references": [
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/wood/wood_plywood_b.mi].pc_mi", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/materials/architecture/walls/plywood_normal_wall_a.mi].pc_mi",
+			"type": "normal"
+		},
+		{ "id": "[assembly:/_pro/environment/materials/decals/markings/paint_wood_details_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/decals/wall/decal_details_plywood_a.mi].pc_mi", "type": "normal" },
+		{ "id": "[assembly:/_pro/environment/materials/generic/plastic/resin_white_a.mi].pc_mi", "type": "normal" },
+		{
+			"id": "[assembly:/_pro/environment/materials/levels/the_facility/facility_yacht_beams.mi].pc_mi",
+			"type": "normal"
+		}
+	]
+}
