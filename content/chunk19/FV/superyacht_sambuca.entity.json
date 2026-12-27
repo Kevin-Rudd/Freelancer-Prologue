@@ -291,6 +291,10 @@
 		{
 			"ref": "56db673d79439a4c",
 			"externalScene": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype"
+		},
+		{
+			"ref": "d015aec3b1c79106",
+			"externalScene": "[assembly:/_pro/scenes/missions/miami/location.brick].pc_entitytype"
 		}
 	],
 	"pinConnectionOverrides": [],
