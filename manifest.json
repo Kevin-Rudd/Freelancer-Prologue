@@ -7,5 +7,17 @@
 	"frameworkVersion": "3.0.7",
 	"url": "https://nexusmods.com/hitman3/mods/867",
 	"conditions": { "supportedGames": ["h3"] },
-	"data": { "contentFolders": ["content"], "blobFolders": ["blobs"] }
+	"data": { "contentFolders": ["content"], "blobFolders": ["blobs"] },
+	"options": [
+		{
+			"id": "peacock-plugin",
+			"type": "boolean",
+			"name": "Peacock Plugin",
+			"description": "Not recommended if you're using Mission Companion (SDK)",
+			"defaultValue": false,
+			"data": {
+				"peacockPlugins": ["Yacht.plugin.js"]
+			}
+		}
+	]
 }
